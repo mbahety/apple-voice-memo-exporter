@@ -1,0 +1,11 @@
+# names.txt — one Voice Memos recording name per line
+# Copy this file to names.txt and replace with your own recording names.
+# Names must match exactly what appears in the Voice Memos app (case-sensitive).
+# The .m4a extension is optional — the script strips it automatically.
+
+My morning walk thoughts 2023-06-15
+Ideas for side project
+Book notes - Atomic Habits
+Team meeting debrief 2024-01-10.m4a
+Travel reflections - Tokyo trip
+Goals review Q1 2024
