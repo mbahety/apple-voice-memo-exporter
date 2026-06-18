@@ -1,3 +1,8 @@
+# Personal data — do not commit these
+names.txt
+*.json
+*.log
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
