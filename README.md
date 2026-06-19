@@ -1,6 +1,8 @@
 # apple-voice-memo-exporter
 
-Export your Apple Voice Memos, including metadata and on-device transcripts, to a structured JSON file, ready for search, analysis, or any downstream use.
+Most Voice Memos are recorded on an iPhone: walks, ideas, meeting notes, journal entries, years of them. Apple gives you no way to get that data out in bulk, no export button, no API, just one recording at a time through the Share sheet.
+
+This script solves that. If your iPhone recordings sync to a Mac through iCloud, this pulls every recording's metadata and Apple's on-device transcript into a single structured JSON file: ready for search, analysis, or feeding into any tool you want.
 
 ---
 
